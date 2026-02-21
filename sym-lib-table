@@ -1,5 +1,5 @@
 (sym_lib_table
   (version 7)
-  (lib (name "mg24")(type "KiCad")(uri "${KIPRJMOD}/Seeed_Studio_XIAO_Series.kicad_sym")(options "")(descr ""))
   (lib (name "tmp119")(type "KiCad")(uri "${KIPRJMOD}/2025-06-14_13-35-07.kicad_sym")(options "")(descr ""))
+  (lib (name "xiao")(type "KiCad")(uri "${KIPRJMOD}/Seeed_Studio_XIAO_Series-20240814.kicad_sym")(options "")(descr ""))
 )
